@@ -1,0 +1,225 @@
+/* ====== app.css - Estilos unificados ====== */
+
+/* HTML y APP adaptacion a cualquier pantalla. */
+
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Asegura que html, body y root ocupen toda la pantalla */
+html, body, #root {
+  height: auto;
+  width: 100%;
+  font-family: 'Knewave', cursive, Arial, sans-serif;
+  background-color: rgb(29, 29, 29);
+  color: rgb(255, 255, 255);
+}
+
+/* Contenedor principal adaptable */
+
+.container {
+  width: 100%;
+  padding: auto;
+  box-sizing: border-box;
+  border: 3px solid rgb(172, 0, 0);
+  border-radius: 8px;
+  background-color: rgb(29, 29, 29);
+  color: white;
+  margin: 0 auto;
+}
+
+/* Media query para pantallas pequeñas */
+@media (max-width: 768px) {
+  .container {
+    padding: 10px;
+    border-width: 3px;
+  }
+}
+
+/* BANNER*/
+
+.banner {
+  width: 100%;
+  overflow: hidden; /* Para evitar scroll si la imagen es muy grande */
+  border-radius: 8px; /* Opcional, para bordes redondeados */
+}
+
+.banner-image {
+  width: 100%;       /* La imagen ocupa todo el ancho del contenedor */
+  height: auto;      /* Mantiene la proporción original */
+  display: block;    /* Elimina espacio debajo de la imagen */
+  object-fit: cover; /* Opcional: recorta la imagen para llenar el contenedor si usas altura fija */
+  max-height: 400px; /* Opcional: limita la altura máxima */
+}
+
+/* Media query para pantallas pequeñas */
+@media (max-width: 768px) {
+  .banner-image {
+    max-height: 250px; /* Ajusta altura para móviles */
+  }
+}
+
+/* Estilos base existentes */
+
+.banner {
+  display: block;
+  max-width: 100%;
+  height: auto ;
+  background-position: center;
+  overflow: hidden;
+}
+
+.knewave-regular {
+  font-family: "Knewave", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h1 {
+  font-size: 4vw;
+  text-decoration: underline;
+  text-underline-offset: 10px;
+  margin-bottom: 30px;
+}
+
+.text-center {text-align: center;}
+
+h1 {font-size: 4vh;}
+
+/* Tienda de Comms */
+
+.market-font {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.market-list {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.market-item {
+  background-color: rgb(255, 255, 255);
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  width: 220px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.market-item img {
+  width: 100%;
+  height: 50vh;
+  object-fit: cover;
+  display: block;
+}
+
+.price-tag {
+  background-color: rgb(255, 255, 255);
+  width: 100%;
+  padding: 12px 0;
+  text-align: center;
+  font-weight: bold;
+  font-size: 18px;
+  color: #2ecc71; /* Verde */
+  border-top: 1px solid #ffffff;
+}
+
+/* Estilos para funcionalidades JavaScript y menús interactivos (Carrito) */
+
+.carrito-contenedor {
+  background-color: #222;
+  color: rgb(255, 255, 255);
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 600px;
+  margin: 30px auto;
+  box-shadow: 0 0 15px rgba(172, 0, 0, 0.7);
+}
+
+.carrito-items {
+  max-height: 300px;
+  overflow-y: auto;
+  margin-bottom: 15px;
+}
+
+.carrito-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #444;
+  padding: 10px 0;
+}
+
+.carrito-item img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-right: 10px;
+}
+
+.carrito-item-info {
+  flex-grow: 1;
+}
+
+.carrito-item-nombre {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.carrito-item-cantidad {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.carrito-item-cantidad button {
+  background-color: #2ecc71;
+  border: none;
+  color: rgb(255, 255, 255);
+  padding: 2px 8px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.carrito-item-precio {
+  font-weight: bold;
+  margin-left: 15px;
+  min-width: 70px;
+  text-align: right;
+}
+
+.carrito-total {
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-align: right;
+}
+
+/* Botón vaciar carrito */
+#vaciar-carrito {
+  width: 100%;
+  font-weight: bold;
+}
+
+/* Botón agregar al carrito */
+.agregar-carrito {
+  margin-top: 10px;
+  width: 90%;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.agregar-carrito:hover {
+  background-color: #27ae60;
+  color: rgb(235, 235, 235);
+}
